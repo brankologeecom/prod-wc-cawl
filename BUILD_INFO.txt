@@ -1,1 +1,1 @@
-Built from Worldline-Plugins/cawl-plugin-woocomerce-PRE-RELEASE@master on Wed Aug 27 09:03:16 UTC 2025
+Built from Worldline-Plugins/cawl-plugin-woocomerce-PRE-RELEASE@master on Wed Aug 27 10:45:54 UTC 2025
